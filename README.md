@@ -100,3 +100,26 @@ Python, TensorFlow, Keras, NumPy, scikit-learn, Jupyter Notebook
 - Repeated experiments with multiple random seeds
 - Dedicated validation data for model selection
 - More extensive evaluation on unseen real-world reviews
+
+## Installation & Usage
+
+Clone the repository:
+
+```bash
+git clone https://github.com/Emreert17/imdb-sentiment-analysis.git
+cd imdb-sentiment-analysis
+```
+
+Install dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+Launch Jupyter Notebook:
+
+```bash
+jupyter notebook
+```
+
+Open `notebooks/imdb_sentiment_analysis.ipynb`.
